@@ -1,0 +1,18 @@
+var a := 1;
+
+{
+
+    def fn() as do {
+
+        ioputfn a;
+    }
+
+    fn(); // 1
+
+    var a := 2;
+    fn(); // 1
+
+}
+
+
+

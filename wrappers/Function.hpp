@@ -44,4 +44,3 @@ class CallableFunction : public Callable {
 
 
 
-

@@ -205,7 +205,6 @@
             initial text = {\textbf{\texttt{`var'}}} 
       ] (decl) {\textbf{START}};
 
-        
       \node[state] (name) [right of = decl] {\textsc{Identifier}};
       \node[state] (expr) [right = 6cm of name] {expression};
       \node[state, accepting] (s_e) [below right of = name] {\texttt{\textbf{;}}};
